@@ -1,0 +1,24 @@
+# build output
+build/
+*.o
+*.exe
+*.class
+*.log
+
+# Gradle
+.gradle/
+!java/gradle/wrapper/gradle-wrapper.jar
+*.jar
+!gradle-wrapper.jar
+
+# Advent of Code puzzle inputs are personal and must not be published
+advent-of-code/inputs/
+input*.txt
+*.in
+
+# editors / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
