@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="uj-coursework: Java, C and C++ coursework">
+  <rect width="1200" height="320" fill="#0B1220"/>
+  <rect x="0" y="0" width="8" height="320" fill="#4FD8EB"/>
+  <text x="56" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF">uj-coursework</text>
+  <text x="56" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#4FD8EB">Selected coursework in Java, C and C++</text>
+  <text x="56" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#C9D3E3">Applied Computer Science, Jagiellonian University - cleaned up, tested, built in CI</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#FFFFFF">
+    <rect x="56" y="200" width="250" height="84" rx="10" fill="#111C2E" stroke="#4FD8EB" stroke-width="1.5"/>
+    <text x="76" y="232" fill="#4FD8EB" font-weight="700">java/</text>
+    <text x="76" y="258" font-size="14" fill="#C9D3E3">interpreter, parallel search</text>
+
+    <rect x="326" y="200" width="250" height="84" rx="10" fill="#111C2E" stroke="#E9A23B" stroke-width="1.5"/>
+    <text x="346" y="232" fill="#E9A23B" font-weight="700">c-systems/</text>
+    <text x="346" y="258" font-size="14" fill="#C9D3E3">processes, FIFO IPC</text>
+
+    <rect x="596" y="200" width="250" height="84" rx="10" fill="#111C2E" stroke="#4FD8EB" stroke-width="1.5"/>
+    <text x="616" y="232" fill="#4FD8EB" font-weight="700">cpp-oop/</text>
+    <text x="616" y="258" font-size="14" fill="#C9D3E3">virtual dispatch, ASCII art</text>
+
+    <rect x="866" y="200" width="278" height="84" rx="10" fill="#111C2E" stroke="#E9A23B" stroke-width="1.5"/>
+    <text x="886" y="232" fill="#E9A23B" font-weight="700">advent-of-code/</text>
+    <text x="886" y="258" font-size="14" fill="#C9D3E3">C++17 puzzle solutions</text>
+  </g>
+</svg>
