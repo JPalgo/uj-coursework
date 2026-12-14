@@ -25,8 +25,8 @@ Each folder has its own short README.
 Java needs JDK 17, the rest only needs a compiler and `make`.
 
 ```bash
-cd java && ./gradlew test        # 68 tests, gradlew.bat on Windows
-cd java && ./gradlew run         # demo: BASIC program + closest pair
+(cd java && ./gradlew test)      # 68 tests, gradlew.bat on Windows
+(cd java && ./gradlew run)       # demo: BASIC program + closest pair
 
 make -C cpp-oop test run         # 15 tests, then draws examples/scene.txt
 make -C advent-of-code test samples

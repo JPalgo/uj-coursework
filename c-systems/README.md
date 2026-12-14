@@ -5,7 +5,7 @@ needs Linux or WSL.
 
 A FIFO is a pipe with a name in the file system, so unlike `pipe()` the two ends don't have to be related processes.
 
-What the launcher does:
+How it runs:
 
 1. `mkdtemp()` + `mkfifo()` to create the pipe in a temporary directory
 2. fork + exec `producer <fifo> <input>` and `consumer <fifo> <output>`
