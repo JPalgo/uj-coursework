@@ -40,7 +40,18 @@ int main(int argc, char** argv) {
         return 2;
     }
     try {
-        const int number = std::stoi(argv[1]);
+        int number = 0;
+        try {
+            std::size_t used = 0;
+            number = std::stoi(argv[1], &used);
+            if (used != std::string(argv[1]).size()) {
+                throw std::invalid_argument("trailing characters");
+            }
+        } catch (const std::logic_error&) {  // std::invalid_argument or std::out_of_range
+            std::cerr << "invalid day '" << argv[1] << "'\n"
+                      << "usage: " << argv[0] << " <day: 1|2|3|6> <input-file | ->\n";
+            return 2;
+        }
         const aoc::Day* day = aoc::findDay(number);
         if (day == nullptr) {
             std::cerr << "day " << number << " is not implemented (available: 1, 2, 3, 6)\n";

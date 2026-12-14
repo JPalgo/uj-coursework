@@ -17,7 +17,11 @@ public final class Eliminator implements PointEliminator {
     private PointPair closest;
     private int nextIndex;
 
+    /** Sets the number of worker threads used for the closest-pair search; must be at least 1. */
     public void setThreads(int threads) {
+        if (threads < 1) {
+            throw new IllegalArgumentException("threads must be at least 1: " + threads);
+        }
         this.threads = threads;
     }
 

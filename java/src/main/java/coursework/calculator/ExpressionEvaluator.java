@@ -70,6 +70,9 @@ final class ExpressionEvaluator {
             if (!operator.equals("*") && right == 0) {
                 throw new BasicException("division by zero");
             }
+            if (operator.equals("/") && value == Integer.MIN_VALUE && right == -1) {
+                throw new BasicException("arithmetic overflow");
+            }
             value = switch (operator) {
                 case "*" -> Math.multiplyExact(value, right);
                 case "/" -> value / right;

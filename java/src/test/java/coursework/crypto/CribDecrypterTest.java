@@ -43,10 +43,10 @@ class CribDecrypterTest {
     @Test
     void recoversTheKeyForTheCribAndDecryptsTheCribCompletely() {
         Map<Character, Character> key = randomKey(42);
-        String phrase = "Wydział Fizyki, Astronomii i Informatyki Stosowanej";
+        String phrase = "Zażółć gęślą, jaźń i pisz";
         String cipher = encrypt("Lorem ipsum " + phrase + " dolor sit amet", key);
 
-        CribDecrypter decrypter = new CribDecrypter(CribDecrypter.FACULTY_NAME);
+        CribDecrypter decrypter = new CribDecrypter(CribDecrypter.DEMO_CRIB);
         decrypter.setInputText(cipher);
 
         Map<Character, Character> decode = decrypter.getDecode();
@@ -64,7 +64,7 @@ class CribDecrypterTest {
 
     @Test
     void ignoresTextWithoutAMatchingPhrase() {
-        CribDecrypter decrypter = new CribDecrypter(CribDecrypter.FACULTY_NAME);
+        CribDecrypter decrypter = new CribDecrypter(CribDecrypter.DEMO_CRIB);
         decrypter.setInputText("nothing to see here, just some ordinary words of various lengths");
         assertTrue(decrypter.getDecode().isEmpty());
         decrypter.setInputText(null);

@@ -17,9 +17,8 @@ import java.util.Map;
  */
 public final class CribDecrypter {
 
-    /** Demo crib: the full name of the author's faculty. */
-    public static final List<String> FACULTY_NAME =
-            List.of("Wydział", "Fizyki,", "Astronomii", "i", "Informatyki", "Stosowanej");
+    /** Demo crib: a Polish pangram fragment, with a comma to show that punctuation is not encrypted. */
+    public static final List<String> DEMO_CRIB = List.of("Zażółć", "gęślą,", "jaźń", "i", "pisz");
 
     private final List<String> crib;
     private final Map<Character, Character> decode = new HashMap<>();

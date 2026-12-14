@@ -2,6 +2,7 @@ package coursework.geometry;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -56,5 +57,12 @@ class EliminatorTest {
         Eliminator eliminator = new Eliminator();
         drain(eliminator, List.of(new Point(0, 0), new Point(1, 1), new Point(5, 5)));
         assertNull(eliminator.get());
+    }
+
+    @Test
+    void rejectsAThreadCountBelowOne() {
+        Eliminator eliminator = new Eliminator();
+        assertThrows(IllegalArgumentException.class, () -> eliminator.setThreads(0));
+        assertThrows(IllegalArgumentException.class, () -> eliminator.setThreads(-3));
     }
 }
