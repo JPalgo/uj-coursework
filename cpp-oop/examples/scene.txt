@@ -1,0 +1,7 @@
+# A small scene: lines starting with '#' are comments.
+canvas 30 12 .
+
+rectangle 2 1 8 4 #
+square    14 2 3 @
+triangle  20 3 6 *
+circle    8 8 3 o
