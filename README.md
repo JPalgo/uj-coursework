@@ -81,7 +81,7 @@ make -C cpp-oop test run
 make -C advent-of-code test samples
 make -C advent-of-code run DAY=1 INPUT=inputs/day01.txt   # your own puzzle input; inputs/ is git-ignored
 
-# C / POSIX (Linux or macOS)
+# C / POSIX (Linux or WSL)
 make -C c-systems test
 ```
 
@@ -89,7 +89,7 @@ make -C c-systems test
 
 | Part | Command | Tests |
 |---|---|---|
-| `java/` | `./gradlew test` | 65 JUnit 5 tests, including parallel-vs-brute-force on random, tied and duplicated points with 1 to 1000 threads |
+| `java/` | `./gradlew test` | 68 JUnit 5 tests, including parallel-vs-brute-force on random, tied and duplicated points with 1 to 1000 threads |
 | `cpp-oop/` | `make test` | 15 tests: golden pictures for each figure, clipping, parser errors, file output, polymorphism through a test double |
 | `advent-of-code/` | `make test` | 16 tests: hand-computed answers, all 9 rock-paper-scissors combinations against an independent table, 500 random signals against a naive reference |
 | `c-systems/` | `make test` | unit test for the chunked copy loop (empty, boundary and 1 MiB sizes) plus an end-to-end script: launcher, hand-made FIFO, failure and clean-up paths |

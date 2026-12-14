@@ -1,6 +1,6 @@
 # java: library of small course projects
 
-JDK 17, Gradle wrapper, JUnit 5 (65 tests). See the [top-level README](../README.md) for the overview.
+JDK 17, Gradle wrapper, JUnit 5 (68 tests). See the [top-level README](../README.md) for the overview.
 
 ```bash
 ./gradlew test     # Windows: gradlew.bat test

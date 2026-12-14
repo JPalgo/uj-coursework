@@ -1,6 +1,6 @@
 # c-systems: producer/consumer over a named pipe
 
-Two independent processes exchange a file through a **named pipe (FIFO)**. POSIX only (Linux, macOS, WSL).
+Two independent processes exchange a file through a **named pipe (FIFO)**. POSIX only; built and tested on Linux (or WSL).
 
 ## The IPC mechanism
 

@@ -1,4 +1,4 @@
-# Producer/consumer over a named pipe (POSIX). Build on Linux/macOS: `make`, test: `make test`.
+# Producer/consumer over a named pipe (POSIX). Build on Linux (or WSL): `make`, test: `make test`.
 CC      ?= cc
 CFLAGS  ?= -O2
 CFLAGS  += -std=gnu11 -Wall -Wextra -Wpedantic
